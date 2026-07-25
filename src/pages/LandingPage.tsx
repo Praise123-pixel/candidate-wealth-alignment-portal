@@ -29,7 +29,7 @@ export function LandingPage({
             <span>Explore Candidates</span>
             <Icon name="arrow" className="button-icon" />
           </button>
-          <button className="button button-secondary">Compare Two Candidates</button>
+          <button className="button button-secondary" onClick={(event) => onNavigate(event, "/compare")}>Compare Two Candidates</button>
         </div>
       </section>
 

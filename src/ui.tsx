@@ -19,7 +19,11 @@ export function Icon({
     | "filter"
     | "external"
     | "chevron-right"
-    | "info";
+    | "info"
+    | "swap"
+    | "bolt"
+    | "layers"
+    | "shield";
   className?: string;
 }) {
   const common = {
@@ -141,6 +145,36 @@ export function Icon({
           <circle cx="12" cy="12" r="9" />
           <path d="M12 10v6" />
           <path d="M12 7h.01" />
+        </svg>
+      );
+    case "swap":
+      return (
+        <svg {...common}>
+          <path d="M7 7h12" />
+          <path d="m10 4-3 3 3 3" />
+          <path d="M17 17H5" />
+          <path d="m14 14 3 3-3 3" />
+        </svg>
+      );
+    case "bolt":
+      return (
+        <svg {...common}>
+          <path d="m13 2-9 12h7l-1 8 9-12h-7z" />
+        </svg>
+      );
+    case "layers":
+      return (
+        <svg {...common}>
+          <path d="m12 2 9 5-9 5-9-5 9-5Z" />
+          <path d="m3 12 9 5 9-5" />
+          <path d="m3 17 9 5 9-5" />
+        </svg>
+      );
+    case "shield":
+      return (
+        <svg {...common}>
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z" />
+          <path d="m9 12 2 2 4-4" />
         </svg>
       );
   }

@@ -1,5 +1,6 @@
 import { MouseEvent, useEffect, useState } from "react";
 import { CandidateProfilePage } from "./pages/CandidateProfilePage";
+import { ComparisonPage } from "./pages/ComparisonPage";
 import { LandingPage } from "./pages/LandingPage";
 import { SiteFooter, SiteHeader } from "./ui";
 
@@ -38,6 +39,8 @@ function RootApp() {
         <SiteHeader onNavigate={onNavigate} />
         {pathname === "/candidate/maria-silva" ? (
           <CandidateProfilePage onNavigate={onNavigate} />
+        ) : pathname === "/compare" ? (
+          <ComparisonPage />
         ) : (
           <LandingPage onNavigate={onNavigate} />
         )}

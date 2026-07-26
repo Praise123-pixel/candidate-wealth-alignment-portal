@@ -23,7 +23,8 @@ export function Icon({
     | "swap"
     | "bolt"
     | "layers"
-    | "shield";
+    | "shield"
+    | "trend";
   className?: string;
 }) {
   const common = {
@@ -175,6 +176,13 @@ export function Icon({
         <svg {...common}>
           <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z" />
           <path d="m9 12 2 2 4-4" />
+        </svg>
+      );
+    case "trend":
+      return (
+        <svg {...common}>
+          <path d="m3 17 6-6 4 4 8-8" />
+          <path d="M15 7h6v6" />
         </svg>
       );
   }

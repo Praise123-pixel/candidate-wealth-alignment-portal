@@ -24,7 +24,7 @@ export type VoteRow = {
 export const navItems = [
   { label: "Explore", path: "/" },
   { label: "Compare", path: "/compare" },
-  { label: "Map", path: "/" },
+  { label: "Map", path: "/map" },
   { label: "Data & Method", path: "/" },
   { label: "About", path: "/" }
 ];

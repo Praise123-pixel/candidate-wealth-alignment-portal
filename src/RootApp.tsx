@@ -2,6 +2,7 @@ import { MouseEvent, useEffect, useState } from "react";
 import { CandidateProfilePage } from "./pages/CandidateProfilePage";
 import { ComparisonPage } from "./pages/ComparisonPage";
 import { LandingPage } from "./pages/LandingPage";
+import { MapPage } from "./pages/MapPage";
 import { SiteFooter, SiteHeader } from "./ui";
 
 function usePathname() {
@@ -41,6 +42,8 @@ function RootApp() {
           <CandidateProfilePage onNavigate={onNavigate} />
         ) : pathname === "/compare" ? (
           <ComparisonPage />
+        ) : pathname === "/map" ? (
+          <MapPage />
         ) : (
           <LandingPage onNavigate={onNavigate} />
         )}
